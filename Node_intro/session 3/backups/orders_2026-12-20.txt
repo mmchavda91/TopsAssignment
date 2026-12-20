@@ -1,0 +1,4 @@
+Meera,Navrangpura,2
+Aarav,Satellite,4
+Priya,Paldi,10
+Vikram,Bodakdev,25
