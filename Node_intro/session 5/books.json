@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "The Guide",
+    "author": "R. K. Narayan",
+    "copies": 4,
+    "branchCity": "Ahmedabad"
+  },
+  {
+    "id": 2,
+    "title": "Godaan",
+    "author": "Munshi Premchand",
+    "copies": 3,
+    "branchCity": "Lucknow"
+  },
+  {
+    "id": 3,
+    "title": "Wings of Fire",
+    "author": "A. P. J. Abdul Kalam",
+    "copies": 5,
+    "branchCity": "Chennai"
+  },
+  {
+    "id": 4,
+    "title": "Train to Pakistan",
+    "author": "Khushwant Singh",
+    "copies": 2,
+    "branchCity": "Delhi"
+  },
+  {
+    "id": 5,
+    "title": "Gitanjali",
+    "author": "Rabindranath Tagore",
+    "copies": 6,
+    "branchCity": "Kolkata"
+  },
+  {
+    "id": 6,
+    "title": "Samskara",
+    "author": "U. R. Ananthamurthy",
+    "copies": 0,
+    "branchCity": "Bengaluru"
+  }
+]
